@@ -19,7 +19,7 @@ After you have those files, open cmd.exe in the directory you downloaded to. You
 The build should be in a folder named "852_1" after extracting.
 ## Running
 > [!WARNING]
-> This build is particularly broken, and will require some patches to get working. You should also expect crashes and unbeatable chambers.  
+> This build is particularly unstable, and will require some patches to get working. You should also expect crashes and unbeatable chambers.  
 
 Running hl2.exe directly will NOT work. You need to run it with a few extra arguments.  
 
