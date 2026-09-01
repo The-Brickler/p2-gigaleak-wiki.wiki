@@ -16,7 +16,7 @@ After you have those files, open cmd.exe in the directory you downloaded to. You
 
 The build should be in a folder named "841_0" after extracting.
 ## Running
-For whatever reason, the Feb 2010 build does not come with a hl2.exe file. You'll need to supplement it with your own. You can use any hl2.exe, such as [this one](/The-Brickler/p2-gigaleak-wiki/blob/main/files/hl2.exe). (Taken from retail Portal 1)
+For whatever reason, the Feb 2010 build does not come with a hl2.exe file. You'll need to supplement it with your own. You can use any hl2.exe, such as [this one](/The-Brickler/p2-gigaleak-wiki/blob/main/files/Feb2010/hl2.exe). (Taken from retail Portal 1)
 
 Running hl2.exe directly will NOT work. You need to run it with a few extra arguments.  
 
