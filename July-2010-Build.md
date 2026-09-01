@@ -37,6 +37,9 @@ The easiest way to launch on Linux is to add it as a Non-Steam Game, so that you
 
 ***
 
+> [!TIP]
+> The title screen will say "NO STEAM" and won't let you start a new game. This can be easily bypassed by running `map sp_intro_01` in console.
+
 ## Patches
 ### High CPU Thread Patch
 If your CPU has more than 32 threads, the game will fail to launch with an error. This can be fixed by using a [wrapper program](https://mikes.software/threadfix/).  
