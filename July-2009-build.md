@@ -46,7 +46,7 @@ Place "hl2.wrap.exe" next to "hl2.exe", and make sure to update your "launch.bat
 ***
 
 ### GLADoS Voice Patch
-By default, GLADoS will not have voice lines. This can be fixed by adding this [mapspawn.nut](/The-Brickler/p2-gigaleak-wiki/blob/main/files/mapspawn.nut) file to portal2/scripts/vscripts/  
+By default, GLADoS will not have voice lines. This can be fixed by adding this [mapspawn.nut](/The-Brickler/p2-gigaleak-wiki/blob/main/files/July2009/mapspawn.nut) file to portal2/scripts/vscripts/  
 (Thanks to ny.bd on Discord for the patch)
 
 ***
@@ -58,7 +58,7 @@ The fix for this is to copy over the assets from your copy of HL2 into this buil
 
 1. Extract everything from "hl2_misc_dir.vpk", "hl2_textures_dir.vpk", and "hl2_sound_misc_dir.vpk" into 2009's hl2 folder.  
 2. Copy the "scripts" folder from hl2 into 2009's hl2 folder.  
-3. Replace 2009's portal2/scripts/game_sounds_manifest.txt with [this](/The-Brickler/p2-gigaleak-wiki/blob/main/files/game_sounds_manifest.txt) updated one
+3. Replace 2009's portal2/scripts/game_sounds_manifest.txt with [this](/The-Brickler/p2-gigaleak-wiki/blob/main/files/July2009/game_sounds_manifest.txt) updated one
 4. Open portal2/gameinfo.txt, and underneath where it says `Game				portal`, add a new line that says `Game				hl2`
 5. Open the game and run `snd_rebuildaudiocache` in the console, and you should be done.
 
