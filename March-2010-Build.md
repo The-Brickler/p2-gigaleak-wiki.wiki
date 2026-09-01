@@ -44,7 +44,7 @@ The game will fail to launch due to a missing startup_loading.vtf file. To fix, 
 
 ***
 ### Missing tempcontent
-This build does not come with a portal2_tempcontent folder, which will cause a lot of missing asset issues. You will need to copy one over from either [February 2010](https://github.com/The-Brickler/p2-gigaleak-wiki/wiki/February-2010-Build) or [July 2009](https://github.com/The-Brickler/p2-gigaleak-wiki/wiki/July-2009-build) to get it working.
+This build does not come with a portal2_tempcontent folder, which will cause a lot of missing asset issues (especially when paint is involved). You will need to copy the portal2_tempcontent folder over from [February 2010](https://github.com/The-Brickler/p2-gigaleak-wiki/wiki/February-2010-Build) to get it working.
 
 ***
 ### High CPU Thread Patch
