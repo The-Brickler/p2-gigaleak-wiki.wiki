@@ -43,6 +43,8 @@ The fix for this is to copy over the assets from your copy of HL2 into this buil
 4. Open portal2/gameinfo.txt, and underneath where it says `Game				portal`, add a new line that says `Game				hl2`
 5. Open the game and run `snd_rebuildaudiocache` in the console, and you should be done.
 
+(Thanks to cocoelacanth on Discord for figuring this out)
+
 ### Multiplayer Patches
 **Warning:** There is inherent risk to playing multiplayer on an old unmaintained build of the Source Engine. Proceed with caution.
 
