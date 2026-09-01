@@ -30,5 +30,22 @@ If your CPU has more than 32 threads, the game will fail to launch with an error
 Place "hl2.wrap.exe" next to "hl2.exe", and make sure to update your "launch.bat" to point to the wrapper file instead.
 
 ### GLADoS Voice Patch
+By default, GLADoS will not have voice lines. This can be fixed by adding this [mapspawn.nut](/The-Brickler/p2-gigaleak-wiki/blob/main/files/mapspawn.nut) file to portal2/scripts/vscripts/  
+(Thanks to ny.bd on Discord for the patch)
 ### Restore missing HL2 Assets
+This build does not come with any assets from Half-Life 2, yet the build attempts to use those assets. This results in a lot of missing textures, error models, and especially a lot of "Oh fiddlesticks, what now?"  
+
+The fix for this is to copy over the assets from your copy of HL2 into this build's hl2 folder. For the Steam version of HL2, you'll need a tool like [VPKEdit](/craftablescience/VPKEdit/releases) to extract the assets from vpk files.
+
+1. Extract everything from "hl2_misc_dir.vpk", "hl2_textures_dir.vpk", and "hl2_sound_misc_dir.vpk" into 2009's hl2 folder.  
+2. Copy the "scripts" folder from hl2 into 2009's hl2 folder.  
+3. Replace 2009's portal2/scripts/game_sounds_manifest.txt with [this](/The-Brickler/p2-gigaleak-wiki/blob/main/files/game_sounds_manifest.txt) updated one
+4. Open portal2/gameinfo.txt, and underneath where it says `Game				portal`, add a new line that says `Game				hl2`
+5. Open the game and run `snd_rebuildaudiocache` in the console, and you should be done.
+
 ### Multiplayer Patches
+**Warning:** There is inherent risk to playing multiplayer on an old unmaintained build of the Source Engine. Proceed with caution.
+
+There is an excellent guide on setting up multiplayer by KabanFriends, that can be found [here](https://gist.github.com/KabanFriends/0f8d266d8f41a366e53795ba617b16df).
+### Getting Hammer and HLMV Running
+There is an excellent guide on setting up Hammer/HLMV by nikolan, that can be found [here](https://gist.github.com/nikolan123/84be972003eceb3cf4a81caba7857f85).
