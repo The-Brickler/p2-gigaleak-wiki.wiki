@@ -48,3 +48,7 @@ Place "hl2.wrap.exe" next to "hl2.exe", and make sure to update your "launch.bat
 ***
 ### Paint Gun Material Fix
 While the Paint Gun exists in this build, it does not have any textures. Extract [this](https://github.com/The-Brickler/p2-gigaleak-wiki/blob/main/files/Mar2010/Weaponizer%20Fix.rar) to the build to restore the textures. (Assets taken from February 2010 build, packaged by ellieredpanda)
+
+***
+### Missing assets fix
+There are occasionally missing assets in some maps. Copying over HL2's assets and March 2010's tempcontent folder (making sure not to overwrite anything) should fix most of these.
