@@ -39,6 +39,9 @@ The easiest way to launch on Linux is to add it as a Non-Steam Game, so that you
 
 It's recommended to read the rest of this page to see what patches you may need.
 ## Patches
+### Nikolan's 852_0 patcher
+Nikolan123 has created a wonderful tool that applies all the below patches automatically. Check it out [here](https://github.com/nikolan123/portal2-852_0-patcher).
+
 ### High CPU Thread Patch
 If your CPU has more than 32 threads, the game will fail to launch with an error. This can be fixed by using a [wrapper program](https://mikes.software/threadfix/).  
 Place "hl2.wrap.exe" next to "hl2.exe", and make sure to update your "launch.bat" to point to the wrapper file instead.
