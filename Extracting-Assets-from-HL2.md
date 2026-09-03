@@ -43,3 +43,6 @@ Below the line that says `Game				|gameinfo_path|.`, add a new line that says `G
 Open `hl2/scripts/game_sounds_manifest.txt`, and copy everything between the curly braces `{}`. Now open `portal2/scripts/game_sounds_manifest.txt` and paste everything you copied at the end of the file, but before the closing brace `}`.
 
 Finally, open the game and run `snd_rebuildaudiocache`, and you _should_ be done!
+
+
+(Thanks to cocoelacanth on Discord for figuring this out)
