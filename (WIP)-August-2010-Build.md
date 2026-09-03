@@ -1,6 +1,3 @@
-> [!WARNING]
-> This page is not complete, and is lacking information on any needed patches
-
 ## Extracting
 You will need the following files from the leak to extract this build:
 
@@ -46,3 +43,10 @@ The easiest way to launch on Linux is to add it as a Non-Steam Game, so that you
 > The title screen will say "NO STEAM" and won't let you start a new game. This can be easily bypassed by running `map sp_intro_01` in console.
 
 ## Patches
+### High CPU Thread Patch
+If your CPU has more than 32 threads, the game will fail to launch with an error. This can be fixed by using a [wrapper program](https://mikes.software/threadfix/).  
+Place "hl2.wrap.exe" next to "hl2.exe", and make sure to update your "launch.bat" to point to the wrapper file instead.
+
+***
+### Missing assets fix
+There are occasionally missing assets in some maps. Copying over HL2's assets (see [here](https://github.com/The-Brickler/p2-gigaleak-wiki/wiki/Extracting-Assets-from-HL2)) should fix a lot of these.
