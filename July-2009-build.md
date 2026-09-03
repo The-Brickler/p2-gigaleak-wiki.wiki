@@ -54,15 +54,8 @@ By default, GLADoS will not have voice lines. This can be fixed by adding this [
 ### Restore missing HL2 Assets
 This build does not come with any assets from Half-Life 2, yet the build attempts to use those assets. This results in a lot of missing textures, error models, and especially a lot of "Oh fiddlesticks, what now?"  
 
-The fix for this is to copy over the assets from your copy of HL2 into this build's hl2 folder. For the Steam version of HL2, you'll need a tool like [VPKEdit](/craftablescience/VPKEdit/releases) to extract the assets from vpk files.
-
-1. Extract everything from "hl2_misc_dir.vpk", "hl2_textures_dir.vpk", and "hl2_sound_misc_dir.vpk" into 2009's hl2 folder.  
-2. Copy the "scripts" folder from hl2 into 2009's hl2 folder.  
-3. Replace 2009's portal2/scripts/game_sounds_manifest.txt with [this](/The-Brickler/p2-gigaleak-wiki/blob/main/files/July2009/game_sounds_manifest.txt) updated one
-4. Open portal2/gameinfo.txt, and underneath where it says `Game				portal`, add a new line that says `Game				hl2`
-5. Open the game and run `snd_rebuildaudiocache` in the console, and you should be done.
-
-(Thanks to cocoelacanth on Discord for figuring this out)
+The fix for this is to copy over the assets from your copy of HL2 into this build's hl2 folder.  
+See [Extracting Assets from HL2](https://github.com/The-Brickler/p2-gigaleak-wiki/wiki/Extracting-Assets-from-HL2) for information on how to do this.
 
 ***
 
