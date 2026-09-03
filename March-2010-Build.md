@@ -53,4 +53,18 @@ Place "hl2.wrap.exe" next to "hl2.exe", and make sure to update your "launch.bat
 
 ***
 ### Paint Gun Material Fix
+> [!NOTE]
+> If you copied over February 2010's tempcontent folder in a previous step, this is unnecessary.
+
 While the Paint Gun exists in this build, it does not have any textures. Extract [this](https://github.com/The-Brickler/p2-gigaleak-wiki/blob/main/files/Mar2010/Weaponizer%20Fix.rar) to the build to restore the textures. (Assets taken from February 2010 build, packaged by ellieredpanda)
+
+***
+### Missing Paint Particles
+> [!NOTE]
+> If you copied over February 2010's tempcontent folder in a previous step, this is unnecessary.
+
+This build by default is missing the particles for paint. This causes it to show up as a bunch of red Xs, that can very easily overload and crash the game.
+
+The easiest fix is to just turn off particles by running `r_drawparticles 0` in console.
+
+To fix it permanently without disabling particles, copy over February 2010's tempcontent folder.
